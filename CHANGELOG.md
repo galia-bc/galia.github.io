@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.122 - Stable
+
+- Promote beta 0.4.122 to stable.
+
 ## 0.4.119 - Beta (2026-11-10)
 
 - Resolve simultaneous Skirmish invitations into one duel while preserving item, interaction and activity permissions.
