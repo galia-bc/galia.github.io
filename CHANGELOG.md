@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.123 - Beta and Stable
+
+- Publish version 0.4.123 to both channels.
+
 ## 0.4.122 - Stable
 
 - Promote beta 0.4.122 to stable.
